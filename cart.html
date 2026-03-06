@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furni Furniture</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+           <nav class="custom-navbar navbar navbar-expand-md navbar-dark"> 
+  <div class="container"> 
+    <a class="navbar-brand" href="index.html">Furni<span>.</span></a> 
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarsFurni"> 
+       <span class="navbar-toggler-icon"></span></button> 
+ 
+    <div class="collapse navbar-collapse" id="navbarsFurni"> 
+      <ul class="custom-navbar-nav navbar-nav ms-auto mb-2 mb-md-0"> 
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li> 
+        <li class="nav-item"><a class="nav-link" href="shop.html">Shop</a></li> 
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li> 
+        <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li> 
+        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li> 
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li> 
+      </ul> 
+ 
+      <ul class="custom-navbar-cta navbar-nav ms-5"> 
+        <li class="nav-item"><a class="nav-link" href="#"><img src="user.svg" alt="User"></a></li> 
+        <li class="nav-item"><a class="nav-link" href="cart.html"><img src="cart.svg" alt="Cart"></a></li> 
+      </ul> 
+    </div> 
+  </div> 
+</nav>
+
+    <div class="hero"> 
+<div class="container"> 
+<div class="row justify-content-between"> 
+<div class="col-lg-5"> 
+<div class="intro-excerpt"> 
+<h1 class="mt-5">CART</h1> 
+<p class="mb-3 text-muted">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique</p> 
+<p> 
+<a href="shop.html" class="btn btn-secondary me-2">Shop Now</a> 
+<a href="#" class="btn btn-white-outline">Explore</a> 
+</p> 
+</div> 
+</div> 
+<div class="col-lg-7"> 
+    <img src="couch.png" class="img-fluid" alt="Hero Image"> 
+<div class="hero-img-wrap"> 
+</div> 
+</div> 
+</div> 
+</div> 
+</div> 
+
+<div class="untree_co-section before-footer-section">
+<div class="container">
+
+<div class="row mb-5">
+
+<form class="col-md-12">
+
+<div class="site-blocks-table">
+
+<table class="table text-center">
+
+<thead>
+<tr>
+<th class="product-thumbnail">Image</th>
+<th class="product-name">Product</th>
+<th class="product-price">Price</th>
+<th class="product-quantity">Quantity</th>
+<th class="product-total">Total</th>
+<th class="product-remove">Remove</th>
+</tr>
+</thead>
+
+<tbody>
+
+<!-- Product 1 -->
+<tr>
+
+<td class="product-thumbnail">
+<img src="product-1.png" class="img-fluid">
+</td>
+
+<td class="product-name">
+<h2 class="text-black">Product 1</h2>
+</td>
+
+<td>$49.00</td>
+
+<td>
+
+<div class="input-group d-flex align-items-center justify-content-center quantity-container" style="max-width:140px;margin:auto;">
+
+<button class="btn b decrease" type="button">-</button>
+
+<input type="text" class="form-control text-center quantity-amount" value="1">
+
+<button class="btn  increase" type="button">+</button>
+
+</div>
+
+</td>
+
+<td>$49.00</td>
+
+<td>
+<a href="#" class="btn btn-black btn-sm">X</a>
+</td>
+
+</tr>
+
+
+<!-- Product 2 -->
+<tr>
+
+<td class="product-thumbnail">
+<img src="product-2.png" class="img-fluid">
+</td>
+
+<td class="product-name">
+<h2 class="text-black">Product 2</h2>
+</td>
+
+<td>$49.00</td>
+
+<td>
+
+<div class="input-group d-flex align-items-center justify-content-center quantity-container" style="max-width:140px;margin:auto;">
+
+<button class="btn decrease" type="button">-</button>
+
+<input type="text" class="form-control text-center quantity-amount" value="1">
+
+<button class="btn increase" type="button">+</button>
+
+</div>
+
+</td>
+
+<td>$49.00</td>
+
+<td>
+<a href="#" class="btn btn-black btn-sm">X</a>
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+</div>
+
+<div class="container">
+<div class="row"> 
+  <div class="col-md-6"> 
+    <div class="row mb-5"> 
+      <div class="col-md-6 mb-3 mb-md-0"> 
+        <button class="btn btn-black bg-secondary btn-sm btn-block"> Update Cart </button> 
+      </div> 
+ 
+      <div class="col-md-6"> 
+        <button class="btn btn-outline-black bg-secondary btn-sm btn-block"> Continue Shopping </button> 
+      </div> 
+    </div> 
+ 
+    <div class="row"> 
+      <div class="col-md-12"> 
+        <label class="text-black h4" for="coupon">Coupon</label> 
+        <p>Enter your coupon code if you have one.</p> 
+      </div> 
+ 
+      <div class="col-md-8 mb-3 mb-md-0"> 
+        <input type="text" class="form-control py-3" id="coupon" placeholder="Coupon Code"> 
+      </div> 
+ 
+      <div class="col-md-4"> 
+        <button class="btn btn-black bg-secondary"> Apply Coupon </button> 
+      </div> 
+    </div> 
+  </div>
+    <div class="col-md-6 pl-5"> 
+    <div class="row justify-content-end"> 
+      <div class="col-md-7"> 
+        <div class="row"> 
+          <div class="col-md-12 text-right border-bottom mb-5"> 
+            <h3 class="text-black h4 text-uppercase">Cart Totals</h3> 
+          </div> 
+        </div> 
+ 
+        <div class="row mb-3"> 
+          <div class="col-md-6"> 
+            <span class="text-black">Subtotal</span> 
+          </div> 
+          <div class="col-md-6 text-right"> 
+            <strong class="text-black">$230.00</strong> 
+          </div> 
+        </div> 
+ 
+        <div class="row mb-5"> 
+          <div class="col-md-6"> 
+            <span class="text-black">Total</span> 
+          </div> 
+          <div class="col-md-6 text-right"> 
+            <strong class="text-black">$230.00</strong> 
+          </div> 
+        </div> 
+         <div class="row"> 
+          <div class="col-md-12"> 
+            <button 
+              class="btn btn-black bg-secondary btn-lg py-3 btn-block" 
+              onclick="window.location='checkout.html'" 
+            > 
+              Proceed To Checkout 
+            </button> 
+          </div> 
+        </div> 
+      </div> 
+    </div> 
+  </div> 
+</div>  
+</div>
+
+<footer class="footer-section">
+  <div class="container">
+
+    <!-- newsletter + image -->
+    <div class="row align-items-center mb-5">
+
+      <!-- الفورم -->
+      <div class="col-lg-8">
+        <div class="subscription-form">
+          <h3 class="d-flex align-items-center">
+            <span class="me-2">
+              <img src="envelope-outline.svg" alt="Image" class="img-fluid">
+            </span>
+            <span class="text-muted">Subscribe to Newsletter</span>
+          </h3>
+
+          <form action="#" class="row g-3">
+            <div class="col-auto">
+              <input type="text" class="form-control" placeholder="Enter your name">
+            </div>
+
+            <div class="col-auto">
+              <input type="email" class="form-control" placeholder="Enter your email">
+            </div>
+
+            <div class="col-auto">
+              <button class="btn btn-primary">
+                <span class="fa fa-paper-plane"></span>
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-lg-4 text-end">
+        <div class="sofa-img">
+          <img src="sofa.png" alt="Image" class="img-fluid">
+        </div>
+      </div>
+
+    </div>
+
+    <div class="row g-5 mb-5">
+
+      <div class="col-lg-4">
+        <div class="mb-4 footer-logo-wrap">
+          <a href="#" class="footer-logo text-muted">Furni<span class="text-muted">.</span></a>
+        </div>
+
+        <p class="mb-4">
+          Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada.
+          Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique.
+        </p>
+
+        <ul class="list-unstyled custom-social d-flex justify-content-around">
+          <li><a href="#"><span class="fa fa-brands fa-facebook-f bg-secondary rounded-circle p-2"></span></a></li>
+          <li><a href="#"><span class="fa fa-brands fa-twitter bg-secondary rounded-circle p-2"></span></a></li>
+          <li><a href="#"><span class="fa fa-brands fa-instagram bg-secondary rounded-circle p-2"></span></a></li>
+          <li><a href="#"><span class="fa fa-brands fa-linkedin bg-secondary rounded-circle p-2"></span></a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-8">
+        <div class="row links-wrap">
+          <div class="col-6 col-sm-6 col-md-3">
+            <ul class="list-unstyled link-offset-2">
+              <li><a href="#">About us</a></li>
+              <br>
+              <li><a href="#">Services</a></li>
+              <br>
+              <li><a href="#">Blog</a></li>
+              <br>
+              <li><a href="#">Contact us</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-6 col-md-3">
+            <ul class="list-unstyled">
+              <li><a href="#">Support</a></li>
+              <br>
+              <li><a href="#">Knowledge base</a></li>
+              <br>
+              <li><a href="#">Live chat</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-6 col-md-3">
+            <ul class="list-unstyled">
+              <li><a href="#">Jobs</a></li>
+              <br>
+              <li><a href="#">Our team</a></li>
+              <br>
+              <li><a href="#">Leadership</a></li>
+              <br>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="col-6 col-sm-6 col-md-3">
+            <ul class="list-unstyled">
+              <li><a href="#">Nordic Chair</a></li>
+              <br>
+              <li><a href="#">Kruzo Aero</a></li>
+              <br>
+              <li><a href="#">Ergonomic Chair</a></li>
+
+            </ul>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <div class="border-top copyright">
+      <div class="row pt-4">
+
+        <div class="col-lg-6">
+          <p class="mb-2 text-center text-lg-start">
+            Copyright &copy;
+            <script>document.write(new Date().getFullYear());</script>
+            . All Rights Reserved — Designed with love by We Programer
+            <a href="">Untree.co</a>
+            Distributed By
+            <a href="">Yassen Drdery</a>
+          </p>
+        </div>
+
+        <div class="col-lg-6 text-center text-lg-end">
+          <ul class="list-unstyled d-inline-flex ms-auto">
+            <li class="me-4"><a href="#">Terms &amp; Conditions</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+<script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
